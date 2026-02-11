@@ -1,6 +1,8 @@
-pandas
-streamlit
-plotly
+pandas>=2.0.0
+streamlit>=1.35.0
+plotly>=5.0.0
 scipy
 statsmodels
 numpy
+pyarrow
+
